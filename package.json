@@ -1,0 +1,24 @@
+{
+  "name": "l1-rw131-hotspot",
+  "version": "1.0.0",
+  "description": "Link One L1-RW131 (BCM5356 2MB Flash / 16MB RAM) Hotspot Cloud Controller, Pix Mercado Pago Gateway, Firmware Forensics Lab & Embedded ANSI C Agent",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types --no-warnings src/server.ts",
+    "dev": "node --watch --experimental-strip-types --no-warnings src/server.ts",
+    "test": "node --test --experimental-strip-types --no-warnings tests/*.test.ts",
+    "fw:inspect": "node --experimental-strip-types --no-warnings firmware/tools/l1_fw_cli.ts",
+    "fw:pack": "node --experimental-strip-types --no-warnings firmware/tools/mk_l1rw131_bin.ts"
+  },
+  "dependencies": {
+    "pg": "^8.13.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/pg": "^8.11.11",
+    "typescript": "^5.8.2"
+  }
+}
