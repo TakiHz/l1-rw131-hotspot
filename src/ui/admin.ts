@@ -273,6 +273,9 @@ export function renderAdminConsoleHtml(params: {
     .panel-grid > [role="tabpanel"] {
       grid-area: 1 / 1;
     }
+    .panel-grid > [role="tabpanel"][hidden] {
+      pointer-events: none;
+    }
     .panel-inner {
       display: flex;
       flex-direction: column;
